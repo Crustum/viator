@@ -17,8 +17,8 @@
     "require": {
         "php": ">=8.4",
         "cakephp/cakephp": "^5.4",
-        "crustum/investigator": "dev-main",
-        "crustum/scrutator": "dev-main",
+        "crustum/investigator": "^1.0",
+        "crustum/scrutator": "^1.0",
         "nikic/php-parser": "^5.4",
         "phpstan/phpdoc-parser": "^2.1",
         "twig/twig": "^3.30"
@@ -33,7 +33,7 @@
         "phpstan/phpstan": "^2.3",
         "phpunit/phpunit": "^11.1|^12.5|^13.0|^14.0",
         "rector/rector": "^2.7",
-        "crustum/inertia-cakephp": "dev-main"
+        "crustum/inertia-cakephp": "^1.0"
     },
     "autoload": {
         "psr-4": {
